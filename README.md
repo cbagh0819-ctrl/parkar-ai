@@ -5,6 +5,13 @@
 
 ---
 
+## Try It Live (Zero-Download Interactive Judge Sandbox)
+
+- **Live Hosted App & Municipal Console (GitHub Pages):** **[https://cbagh0819-ctrl.github.io/parkar-ai/](https://cbagh0819-ctrl.github.io/parkar-ai/)**
+  - Interactive in-browser Phone Simulator (`Car` / `Bike` / `Cycle` legality engine, OpenStreetMap dark vector map, live OSRM street routes, AR compass heading scanner, Hindi/Marathi switcher, Shopkeeper updates) synced live to the Municipal Intelligence Dashboard (`docs/` + source in `judge_web/`).
+
+---
+
 ## Demo Video
 
 - **[Watch Edited 1080p Demo Video (`PARKAR_AI_Demo_Video.mp4`)](demo/PARKAR_AI_Demo_Video.mp4)** — 2m34s Full HD walkthrough with neural voice explanation (`en-IN-NeerjaNeural`) and burned-in captions ([SRT](demo/PARKAR_AI_Demo.srt) / [ASS](demo/PARKAR_AI_Demo.ass)).
