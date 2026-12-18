@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-parkar}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_dev_only}
+      POSTGRES_DB: ${POSTGRES_DB:-parkar_ai}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/migrations:/docker-entrypoint-initdb.d:ro
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-parkar}:${POSTGRES_PASSWORD:-change_me_dev_only}@postgres:5432/${POSTGRES_DB:-parkar_ai}
+      PARKAR_JWT_SECRET: ${PARKAR_JWT_SECRET:-dev-only-change-before-prod}
+      STALE_REPORT_MINUTES: ${STALE_REPORT_MINUTES:-15}
+      OSRM_BASE_URL: ${OSRM_BASE_URL:-https://router.project-osrm.org}
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+
+  municipal_dashboard:
+    image: node:22-alpine
+    working_dir: /app
+    volumes:
+      - ./municipal_dashboard:/app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend

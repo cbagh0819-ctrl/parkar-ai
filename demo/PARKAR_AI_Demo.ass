@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,40,&H00FFFFFF,&H0035FFB6,&H0014202C,&HD808101A,-1,0,0,0,100,100,0,0,4,16,0,2,120,120,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:04.60,Default,,0,0,0,,Every peak hour in Nagpur, drivers pack crowded streets like
+Dialogue: 0,0:00:04.60,0:00:09.06,Default,,0,0,0,,Sitabuldi and Dharampeth, while safe legal parking bays stay
+Dialogue: 0,0:00:09.06,0:00:13.81,Default,,0,0,0,,hidden in nearby side lanes. Meet PARKAR AI, a map-first parking
+Dialogue: 0,0:00:13.81,0:00:17.67,Default,,0,0,0,,discovery and augmented reality navigation platform.
+Dialogue: 0,0:00:18.22,0:00:22.29,Default,,0,0,0,,Designed for every commuter, PARKAR AI opens with a simple
+Dialogue: 0,0:00:22.29,0:00:26.63,Default,,0,0,0,,three-step guide and clear permission prompts for GPS, camera,
+Dialogue: 0,0:00:26.63,0:00:31.12,Default,,0,0,0,,and motion sensors, while supporting instant English, Hindi, and
+Dialogue: 0,0:00:31.12,0:00:32.38,Default,,0,0,0,,Marathi switching.
+Dialogue: 0,0:00:32.93,0:00:37.37,Default,,0,0,0,,On launch, the Google Maps style dark interface detects your
+Dialogue: 0,0:00:37.37,0:00:41.80,Default,,0,0,0,,live corridor automatically. Tap Car, Bike, or Cycle, adjust
+Dialogue: 0,0:00:41.80,0:00:46.54,Default,,0,0,0,,your search radius, and PARKAR AI recommends the nearest legally
+Dialogue: 0,0:00:46.54,0:00:50.31,Default,,0,0,0,,verified side-lane bay with its real driving route.
+Dialogue: 0,0:00:50.86,0:00:55.23,Default,,0,0,0,,Drivers can explore every mapped corridor on the Side-Lane
+Dialogue: 0,0:00:55.23,0:00:59.76,Default,,0,0,0,,Discovery Map. Clear green, yellow, and red markers separate
+Dialogue: 0,0:00:59.76,0:01:04.06,Default,,0,0,0,,verified legal bays from unverified alleys and no-parking
+Dialogue: 0,0:01:04.06,0:01:05.04,Default,,0,0,0,,restrictions.
+Dialogue: 0,0:01:05.59,0:01:09.57,Default,,0,0,0,,Tap Navigate to begin real foreground turn-by-turn guidance
+Dialogue: 0,0:01:09.57,0:01:13.41,Default,,0,0,0,,along the snapped street polyline. As you approach a lane
+Dialogue: 0,0:01:13.41,0:01:17.39,Default,,0,0,0,,entrance, switch into the AR Street Scanner for live camera
+Dialogue: 0,0:01:17.39,0:01:20.76,Default,,0,0,0,,directional arrows locked to your compass heading.
+Dialogue: 0,0:01:21.31,0:01:25.82,Default,,0,0,0,,Every bay screen clearly separates verified municipal rules,
+Dialogue: 0,0:01:25.82,0:01:30.55,Default,,0,0,0,,freshness timestamps, and statistical availability predictions.
+Dialogue: 0,0:01:30.55,0:01:35.13,Default,,0,0,0,,Drivers can also run on-demand Gemini Vision for curb gap and
+Dialogue: 0,0:01:35.13,0:01:39.26,Default,,0,0,0,,sign OCR analysis without ever altering official rules.
+Dialogue: 0,0:01:39.81,0:01:44.24,Default,,0,0,0,,Without installing expensive street hardware, availability stays
+Dialogue: 0,0:01:44.24,0:01:48.40,Default,,0,0,0,,current through community updates and a five-step Shopkeeper
+Dialogue: 0,0:01:48.40,0:01:52.69,Default,,0,0,0,,Mode. Local shopkeepers can update open spaces in seconds, and
+Dialogue: 0,0:01:52.69,0:01:56.15,Default,,0,0,0,,duplicate submissions are automatically throttled.
+Dialogue: 0,0:01:56.70,0:02:01.20,Default,,0,0,0,,On the backend, the React Municipal Intelligence dashboard
+Dialogue: 0,0:02:01.20,0:02:05.94,Default,,0,0,0,,connects live to FastAPI and PostGIS. Civic officials monitor
+Dialogue: 0,0:02:05.94,0:02:10.83,Default,,0,0,0,,corridor utilization, inspect crowd ledger activity, and manage
+Dialogue: 0,0:02:10.83,0:02:15.41,Default,,0,0,0,,official parking rules behind JWT authentication with audit
+Dialogue: 0,0:02:15.41,0:02:15.80,Default,,0,0,0,,logs.
+Dialogue: 0,0:02:16.35,0:02:22.02,Default,,0,0,0,,Built with Kotlin Compose, ARCore, FastAPI, PostGIS, React, and
+Dialogue: 0,0:02:22.02,0:02:27.70,Default,,0,0,0,,Gemini AI, PARKAR AI turns hidden side lanes into discoverable,
+Dialogue: 0,0:02:27.70,0:02:33.01,Default,,0,0,0,,verified parking. See hidden parking, and navigate smarter.

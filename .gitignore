@@ -1,0 +1,46 @@
+# Environment & local secrets (NEVER commit)
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+secrets.properties
+**/secrets.properties
+local.properties
+**/local.properties
+*.jks
+*.keystore
+
+# Python, Android & Node build/cache directories
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+*.iml
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+.cxx/
+**/.cxx/
+build/
+**/build/
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+*.apk
+*.aab
+
+# Runtime local databases, uploads & intermediate demo render files
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+backend/uploads/
+demo/audio/
+demo/scenes/
+*.log
+.DS_Store
+Thumbs.db
